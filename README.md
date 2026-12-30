@@ -35,15 +35,18 @@ docker run -d \
   -p 3000:3000 \
   -p 4141:4141 \
   -v copilot-data:/root/.local/share/copilot-api \
-  ghcr.io/starrykira/copilot2api-go
+  ghcr.io/i-curve/copilot2api-go:latest
 ```
+
+For a specific release, omit the `v` prefix from the image tag, e.g.
+`docker pull ghcr.io/i-curve/copilot2api-go:0.0.1`.
 
 #### Docker Compose
 
 ```yaml
 services:
   copilot-go:
-    image: ghcr.io/starrykira/copilot2api-go:latest
+    image: ghcr.io/i-curve/copilot2api-go:latest
     container_name: copilot-go
     restart: unless-stopped
     ports:
@@ -293,15 +296,18 @@ docker run -d \
   -p 3000:3000 \
   -p 4141:4141 \
   -v copilot-data:/root/.local/share/copilot-api \
-  ghcr.io/starrykira/copilot2api-go
+  ghcr.io/i-curve/copilot2api-go:latest
 ```
+
+拉取指定版本时，镜像标签不带 `v` 前缀，例如
+`docker pull ghcr.io/i-curve/copilot2api-go:0.0.1`。
 
 #### Docker Compose
 
 ```yaml
 services:
   copilot-go:
-    image: ghcr.io/starrykira/copilot2api-go:latest
+    image: ghcr.io/i-curve/copilot2api-go:latest
     container_name: copilot-go
     restart: unless-stopped
     ports:
